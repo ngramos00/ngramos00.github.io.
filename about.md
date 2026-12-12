@@ -1,8 +1,7 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
 [Urban Trees](urban_trees.html) | [Fire Impacts](fire_impacts.html) |
-[Shrimp Farm](shrimp.html) | [Project 4](project4.html)
+[Shrimp Farm](shrimp.html) | [Cholera MAUP](cholera.html)
 
----
 
 # About
 
