@@ -20,9 +20,8 @@ Summarized current wildfire impacts, including total fires, injuries, and indivi
 #### [Siting a Sustainable Shrimp Farm](shrimp.html)
 Combined five reclassified raster layers in ArcGIS Pro to locate the most suitable areas for a sustainable shrimp farm.
 
-#### [Fourth Project](project4.html)
-[One sentence on what this map shows and what you used.]
-
+#### [Cholera MAUP](cholera.html)
+Demonstrated how aggregating the same cholera death points to different boundaries changes the apparent pattern of the 1854 outbreak.
 ---
 
 [More about me](about.html) | [Resume](resume.html)  
